@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm a Finnish teen developer of opensource projects.
 <!--
 **solarfyi/solarfyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
